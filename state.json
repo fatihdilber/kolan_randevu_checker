@@ -1,7 +1,8 @@
 {
   "notifiedSlots": [
     "2027-01-01 08:00",
-    "2027-01-01 08:20"
+    "2027-01-01 08:20",
+    "2027-01-01 08:40"
   ],
   "consecutiveFailures": 0,
   "failureNotified": false,
